@@ -34,7 +34,15 @@ Recover full-output `length` stops (Pi already handles context-clamped replies).
 
 ## Install
 
-Copy the files you want into `~/.pi/agent/extensions/`:
+As a Pi package (recommended):
+
+```bash
+pi install npm:pi-omlx-suite
+# or straight from git, no npm needed:
+pi install git:github.com/PRELVAS94/pi-omlx@main
+```
+
+Or copy the files you want into `~/.pi/agent/extensions/`:
 
 ```bash
 cp extensions/omlx-*.js ~/.pi/agent/extensions/

@@ -1,0 +1,30 @@
+{
+  "name": "pi-omlx-suite",
+  "version": "0.1.0",
+  "description": "Pi extensions for oMLX local models: model-follow, bounded compaction, and length-stop recovery",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "omlx",
+    "local-llm",
+    "apple-silicon"
+  ],
+  "license": "MIT",
+  "author": "Pedro Relvas",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PRELVAS94/pi-omlx.git"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ]
+}
