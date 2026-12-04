@@ -11,6 +11,7 @@
     "apple-silicon"
   ],
   "license": "MIT",
+  "type": "module",
   "author": "Pedro Relvas",
   "repository": {
     "type": "git",
